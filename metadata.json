@@ -1,0 +1,6 @@
+{
+  "name": "Saurabh Medical",
+  "description": "Trusted neighborhood pharmacy — reach Saurabh Medical directly by phone, email, or WhatsApp chat, check opening hours, and get directions on Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
